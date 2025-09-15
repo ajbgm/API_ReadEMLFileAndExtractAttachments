@@ -1,0 +1,6 @@
+@EmlParserApi_HostAddress = http://localhost:5261
+
+POST {{EmlParserApi_HostAddress}}/api/emlparser/parse/
+Accept: application/json
+
+###
